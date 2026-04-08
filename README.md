@@ -1,3 +1,34 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+# RESUME-AI
+=======
+# ⚡ ResumeAI — Job Matcher
+
+AI-powered resume analysis and job matching app built with **Streamlit**, **TF-IDF**, and **cosine similarity**.
+
+---
+
+## Features
+
+| Feature | Details |
+# ⚡ ResumeAI — Job Matcher
+
+AI-powered resume analysis and job matching app built with **Streamlit**, **TF-IDF**, and **cosine similarity**.
+
+---
+
+## Features
+
+| Feature | Details |
+|---|---|
+| 📄 Resume Upload | PDF or TXT; paste text supported |
+| 🔍 NLP Parsing | Skills, contact info, section extraction |
+| 🎯 Job Matching | TF-IDF + skill-overlap scoring against 15 roles |
+| 📊 Score Breakdown | TF-IDF score + Skill Fit score per role |
+| 💡 Suggestions | Critical fixes, improvements, ATS tips |
+| ⬇️ Export | Download improvement report as .txt |
+
 # ⚡ ResumeAI — Job Matcher
 
 AI-powered resume analysis and job matching app built with **Streamlit**, **TF-IDF**, and **cosine similarity**.
@@ -41,16 +72,12 @@ The app opens at **http://localhost:8501**
 resume_matcher/
 ├── app.py                  # Entry point, routing, global CSS
 ├── requirements.txt
-├── pages/
-│   ├── home.py             # Landing page
-│   ├── analyzer.py         # Resume upload + parse
-│   ├── matcher.py          # Job matching results
-│   └── suggestions.py      # Improvement tips
-└── utils/
-    ├── extractor.py        # PDF/TXT text extraction
-    ├── parser.py           # NLP parsing (skills, contact, sections)
-    ├── matcher.py          # TF-IDF job matching engine
-    └── suggestions.py      # Suggestions generator
+├── utils/
+│   ├── extractor.py        # PDF/TXT text extraction
+│   ├── parser.py           # NLP parsing (skills, contact, sections)
+│   ├── matcher.py          # TF-IDF job matching engine
+│   └── suggestions.py      # Suggestions generator
+└── README.md
 ```
 
 ---
@@ -59,14 +86,14 @@ resume_matcher/
 
 ```
 Resume Text
-     │
-     ▼
+  │
+  ▼
 TF-IDF Vectorizer  ──▶  Cosine Similarity (50%)
-                              │
+            │
 Skill Extraction   ──▶  Skill Overlap Score (50%)
   (must-have 60%               │
    nice-to-have 40%)           ▼
-                         Final Match %
+          Final Match %
 ```
 
 ---
